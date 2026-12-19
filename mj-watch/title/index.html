@@ -1,29 +1,50 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="referrer" content="no-referrer">
-<meta name="robots" content="noindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
-<meta property="og:title" content="Фильм или сериал в MJWatch">
-<title>Открыть в MJWatch</title>
-<link rel="stylesheet" href="../join/join.css">
-<script src="title.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="theme-color" content="#161622">
+  <meta name="description" content="Откройте фильм или сериал, которым с вами поделились в MJ Watch.">
+  <meta property="og:title" content="Фильм или сериал в MJ Watch">
+  <meta property="og:description" content="Откройте фильм или сериал, которым с вами поделились в MJ Watch.">
+  <title>Открыть в MJ Watch</title>
+  <link rel="icon" href="../assets/watch-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../links.css">
+  <script src="title.js" defer></script>
 </head>
-<body>
-<main>
-<a class="wordmark" href="https://github.com/MJSasha/mj-watch"><span>MJ</span>Watch</a>
-<section class="card" aria-labelledby="title">
-<h1 id="title">Открыть в MJWatch</h1>
-<p id="intro">Установите актуальную версию приложения, чтобы открыть ссылку.</p>
-<a id="open" class="button primary" hidden>Открыть MJWatch <span aria-hidden="true">↗</span></a>
-<div class="download">
-<a class="button secondary" href="https://github.com/MJSasha/mj-watch/releases/latest/download/MJWatch-mobile.apk">Скачать для Android <span aria-hidden="true">↓</span></a>
-<a id="tmdb" class="tv" hidden>Посмотреть карточку на TMDB</a>
-</div>
-<a class="tv" href="https://github.com/MJSasha/mj-watch/releases/latest/download/MJWatch-tv.apk">Версия для Android TV</a>
-</section>
-</main>
+<body data-page="title">
+  <header class="site-header shell">
+    <a class="brand" href="https://github.com/MJSasha/mj-watch">
+      <img src="../assets/watch-icon.svg" width="44" height="44" alt="">
+      MJ Watch
+    </a>
+  </header>
+  <main class="shell">
+    <section class="link-card" aria-labelledby="title">
+      <div class="link-content">
+        <p id="kind" class="link-kind">Фильм или сериал</p>
+        <h1 id="title">Открыть в MJ Watch</h1>
+        <p id="intro" class="intro">Чтобы открыть фильм или сериал, перейдите по полной ссылке, которой с вами поделились.</p>
+        <p id="detail" class="detail" hidden></p>
+        <div class="actions">
+          <a id="open" class="button primary" hidden>Открыть MJ Watch <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7v2h7.59L4.3 18.29l1.41 1.42L15 10.41V18h2V7z"/></svg></a>
+          <a class="button secondary" href="https://github.com/MJSasha/mj-watch/releases/latest/download/MJWatch-mobile.apk">Скачать для Android <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10l3.5-3.5 1.41 1.41L12 16.83l-5.91-5.92L7.5 9.5 11 13zM5 19h14v2H5z"/></svg></a>
+        </div>
+        <div class="platforms">
+          <a class="platform-link" href="https://github.com/MJSasha/mj-watch/releases/latest/download/MJWatch-tv.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z"/></svg> Android TV</a>
+          <a id="tmdb" class="platform-link" hidden>Карточка на TMDB</a>
+        </div>
+        <p id="hint" class="hint" hidden>После установки вернитесь сюда и нажмите «Открыть MJ Watch».</p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="art-frame">
+          <img class="app-icon" src="../assets/watch-icon.svg" width="116" height="116" alt="">
+        </div>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
